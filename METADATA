@@ -1,0 +1,16 @@
+name: "opencl-kernel-profiler"
+description:
+    "Perfetto-based profiler for OpenCL kernel"
+
+third_party {
+homepage: "https://github.com/google/opencl-kernel-profiler"
+  identifier {
+    type: "Archive"
+    value: "https://github.com/google/opencl-kernel-profiler"
+    primary_source: true
+    version: "2c380aded9ee47aa5a06abd5676cdcfef5f0d5f7"
+  }
+  version: "2c380aded9ee47aa5a06abd5676cdcfef5f0d5f7"
+  last_upgrade_date { year: 2026 month: 7 day: 8 }
+  license_type: NOTICE
+}
