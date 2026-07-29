@@ -1,16 +1,21 @@
-name: "opencl-kernel-profiler"
-description:
-    "Perfetto-based profiler for OpenCL kernel"
+# This project was upgraded with external_updater.
+# Usage: tools/external_updater/updater.sh update external/opencl-kernel-profiler
+# For more info, check https://cs.android.com/android/platform/superproject/main/+/main:tools/external_updater/README.md
 
+name: "opencl-kernel-profiler"
+description: "Perfetto-based profiler for OpenCL kernel"
 third_party {
-homepage: "https://github.com/google/opencl-kernel-profiler"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2026
+    month: 7
+    day: 29
+  }
+  homepage: "https://github.com/google/opencl-kernel-profiler"
   identifier {
     type: "Archive"
     value: "https://github.com/google/opencl-kernel-profiler"
+    version: "0eef56701dab29567ae7a3e8b6d4b9f715a0b26d"
     primary_source: true
-    version: "2c380aded9ee47aa5a06abd5676cdcfef5f0d5f7"
   }
-  version: "2c380aded9ee47aa5a06abd5676cdcfef5f0d5f7"
-  last_upgrade_date { year: 2026 month: 7 day: 8 }
-  license_type: NOTICE
 }
